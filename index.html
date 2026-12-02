@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ASO CBT Practice Test — Odisha Geography</title>
   <style>
     /* =========================================================================
@@ -214,31 +213,27 @@
       padding: 24px;
     }
 
-    /* Discreet Admin Footer Link */
-    .portal-footer {
-      max-width: 1020px;
-      margin: 0 auto 28px;
-      padding: 0 16px;
-      text-align: center;
-      font-size: 0.8rem;
-      color: var(--slate-400);
+    /* Login Tabs */
+    .login-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--slate-100);
+      border-bottom: 1px solid var(--slate-200);
     }
 
-    .discreet-link {
-      color: var(--slate-400);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.15s ease;
+    .login-tab-btn {
+      padding: 14px 16px;
+      background: transparent;
+      color: var(--slate-500);
+      font-weight: 700;
+      font-size: 0.92rem;
+      border-bottom: 3px solid transparent;
     }
 
-    .discreet-link:hover {
-      color: var(--navy-700);
-      text-decoration: underline;
-    }
-
-    .back-to-student-wrap {
-      margin-top: 14px;
-      text-align: center;
+    .login-tab-btn.active {
+      background: var(--white);
+      color: var(--navy-900);
+      border-bottom-color: var(--navy-800);
     }
 
     .form-group {
@@ -1379,13 +1374,219 @@
       .review-card { box-shadow: none; border: 1px solid #cbd5e1; }
     }
   </style>
-</head>
+<style> /* devanagari */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 100;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiGyp8kv8JHgFVrLPTucXtAKPY.woff2) format('woff2');
+      unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+    }
+    /* latin-ext */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 100;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiGyp8kv8JHgFVrLPTufntAKPY.woff2) format('woff2');
+      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    /* latin */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 100;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiGyp8kv8JHgFVrLPTucHtA.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    /* devanagari */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2) format('woff2');
+      unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+    }
+    /* latin-ext */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2) format('woff2');
+      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    /* latin */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins light */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 300;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Light.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+
+    /* poppins regular */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Regular.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins thin */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 100;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Thin.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins medium */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 500;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Medium.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins semi bold */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 600;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-SemiBold.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins bold */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 700;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Bold.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    </style><style> /* devanagari */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 100;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiGyp8kv8JHgFVrLPTucXtAKPY.woff2) format('woff2');
+      unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+    }
+    /* latin-ext */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 100;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiGyp8kv8JHgFVrLPTufntAKPY.woff2) format('woff2');
+      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    /* latin */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 100;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiGyp8kv8JHgFVrLPTucHtA.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    /* devanagari */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2) format('woff2');
+      unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+    }
+    /* latin-ext */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2) format('woff2');
+      unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    /* latin */
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins light */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 300;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Light.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+
+    /* poppins regular */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Regular.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins thin */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 100;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Thin.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins medium */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 500;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Medium.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins semi bold */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 600;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-SemiBold.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* poppins bold */
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 700;
+        src: url(chrome-extension://adikhbfjdbjkhelbdnffogkobkekkkej/assets/poppins/Poppins-Bold.ttf) format('truetype');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    </style></head>
 <body>
 
   <!-- =========================================================================
        SHARED PORTAL HEADER (Login, Instructions, Result)
        ========================================================================= -->
-  <header id="portalHeader" class="portal-header">
+  <header id="portalHeader" class="portal-header hidden">
     <div class="portal-header-inner">
       <div class="brand-group">
         <div class="brand-emblem">ASO</div>
@@ -1399,42 +1600,34 @@
   </header>
 
   <!-- =========================================================================
-       SCREEN 1: LOGIN SCREEN (STUDENT DEFAULT, ADMIN VIA ?admin=true)
+       SCREEN 1: LOGIN SCREEN (STUDENT & ADMIN TABS)
        ========================================================================= -->
-  <main id="screenLogin" class="login-container">
-    <!-- Left Card: Student Login (Default) / Admin Login (Hidden by Default) -->
+  <main id="screenLogin" class="login-container hidden">
+    <!-- Left Card: Login Tabs & Forms -->
     <section class="card">
-      <div class="card-header">
-        <h2 id="loginCardTitle">Student Login</h2>
-        <p id="loginCardSubtitle">Enter your assigned Candidate ID and Password to begin.</p>
+      <div class="login-tabs" role="tablist">
+        <button type="button" id="tabStudentBtn" class="login-tab-btn" role="tab" aria-selected="true">
+          Student Login
+        </button>
+        <button type="button" id="tabAdminBtn" class="login-tab-btn active" role="tab" aria-selected="false">
+          Admin Login
+        </button>
       </div>
 
       <!-- Student Login Panel -->
-      <div id="panelStudentLogin" class="card-body">
+      <div id="panelStudentLogin" class="card-body hidden">
         <div id="studentLoginError" class="error-banner hidden" role="alert"></div>
 
         <form id="studentLoginForm" autocomplete="off">
           <div class="form-group">
             <label for="studentUsernameInput">Student Username / Candidate ID</label>
-            <input
-              type="text"
-              id="studentUsernameInput"
-              class="form-input"
-              placeholder="e.g., aso001"
-              required
-            />
+            <input type="text" id="studentUsernameInput" class="form-input" placeholder="e.g., aso001" required="">
           </div>
 
           <div class="form-group">
             <label for="studentPasswordInput">Password</label>
             <div class="input-wrap">
-              <input
-                type="password"
-                id="studentPasswordInput"
-                class="form-input"
-                placeholder="Enter your password"
-                required
-              />
+              <input type="password" id="studentPasswordInput" class="form-input" placeholder="Enter your password" required="">
               <button type="button" class="eye-toggle-btn" data-target="studentPasswordInput">Show</button>
             </div>
           </div>
@@ -1443,32 +1636,20 @@
         </form>
       </div>
 
-      <!-- Admin Login Panel (Only shown via ?admin=true, #admin, or discreet footer link) -->
-      <div id="panelAdminLogin" class="card-body hidden">
+      <!-- Admin Login Panel -->
+      <div id="panelAdminLogin" class="card-body">
         <div id="adminLoginError" class="error-banner hidden" role="alert"></div>
 
         <form id="adminLoginForm" autocomplete="off">
           <div class="form-group">
             <label for="adminUsernameInput">Admin Username</label>
-            <input
-              type="text"
-              id="adminUsernameInput"
-              class="form-input"
-              placeholder="Enter admin username"
-              required
-            />
+            <input type="text" id="adminUsernameInput" class="form-input" placeholder="Enter admin username" required="">
           </div>
 
           <div class="form-group">
             <label for="adminPasswordInput">Admin Password</label>
             <div class="input-wrap">
-              <input
-                type="password"
-                id="adminPasswordInput"
-                class="form-input"
-                placeholder="Enter admin password"
-                required
-              />
+              <input type="password" id="adminPasswordInput" class="form-input" placeholder="Enter admin password" required="">
               <button type="button" class="eye-toggle-btn" data-target="adminPasswordInput">Show</button>
             </div>
           </div>
@@ -1477,12 +1658,8 @@
         </form>
 
         <div class="hint-box">
-          <strong>Default Admin Credentials:</strong> Username <code>admin</code> &nbsp;|&nbsp; Password <code>admin123</code><br />
+          <strong>Default Admin Credentials:</strong> Username <code>admin</code> &nbsp;|&nbsp; Password <code>admin123</code><br>
           <span style="color: var(--slate-500);">Change <code>ADMIN_CREDENTIALS</code> at the top of the script before sharing publicly.</span>
-        </div>
-
-        <div class="back-to-student-wrap">
-          <a href="#" id="backToStudentBtn" class="discreet-link">&larr; Back to Student Login</a>
         </div>
       </div>
     </section>
@@ -1519,16 +1696,10 @@
     </aside>
   </main>
 
-  <!-- Discreet Footer for Admin Access -->
-  <footer id="studentFooter" class="portal-footer">
-    <span>ASO CBT Practice Test Portal</span> &nbsp;&middot;&nbsp;
-    <a href="?admin=true" id="discreetAdminLink" class="discreet-link">Admin Login</a>
-  </footer>
-
   <!-- =========================================================================
        SCREEN 2: ADMIN DASHBOARD
        ========================================================================= -->
-  <section id="screenAdmin" class="hidden">
+  <section id="screenAdmin" class="">
     <header class="admin-topbar">
       <div class="admin-topbar-inner">
         <div class="brand-group">
@@ -1554,13 +1725,13 @@
         <div class="admin-stat-card">
           <div>
             <div class="admin-stat-label">Total Students</div>
-            <div id="statTotalStudents" class="admin-stat-num">0</div>
+            <div id="statTotalStudents" class="admin-stat-num">6</div>
           </div>
         </div>
         <div class="admin-stat-card">
           <div>
             <div class="admin-stat-label">Active Students</div>
-            <div id="statActiveStudents" class="admin-stat-num" style="color: var(--success);">0</div>
+            <div id="statActiveStudents" class="admin-stat-num" style="color: var(--success);">6</div>
           </div>
         </div>
         <div class="admin-stat-card">
@@ -1574,12 +1745,7 @@
       <!-- Toolbar -->
       <div class="admin-toolbar">
         <div class="search-input-wrap">
-          <input
-            type="text"
-            id="studentSearchInput"
-            class="form-input"
-            placeholder="Search by student name or username..."
-          />
+          <input type="text" id="studentSearchInput" class="form-input" placeholder="Search by student name or username...">
         </div>
         <div class="admin-toolbar-actions">
           <button type="button" id="openAddStudentBtn" class="btn-add-student">+ Add New Student</button>
@@ -1605,7 +1771,181 @@
               <th>Actions</th>
             </tr>
           </thead>
-          <tbody id="studentsTableBody"></tbody>
+          <tbody id="studentsTableBody"><tr>
+          <td>
+            <div class="student-name-cell">Rahul Das</div>
+            
+          </td>
+          <td><code>aso001</code></td>
+          <td>
+            <div class="pwd-cell">
+              <span>•••••••</span>
+              <button type="button" class="pwd-eye-btn" data-action="toggle-pwd" data-id="aso001">
+                Show
+              </button>
+            </div>
+          </td>
+          <td>
+            <span class="status-pill active">
+              Active
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button type="button" class="btn-tbl copy" data-action="copy" data-id="aso001">Copy Invite</button>
+              <button type="button" class="btn-tbl" data-action="edit" data-id="aso001">Edit</button>
+              <button type="button" class="btn-tbl" data-action="toggle-status" data-id="aso001">
+                Block
+              </button>
+              <button type="button" class="btn-tbl delete" data-action="delete" data-id="aso001">Delete</button>
+            </div>
+          </td>
+        </tr><tr>
+          <td>
+            <div class="student-name-cell">Priya Mohanty</div>
+            
+          </td>
+          <td><code>aso002</code></td>
+          <td>
+            <div class="pwd-cell">
+              <span>•••••••</span>
+              <button type="button" class="pwd-eye-btn" data-action="toggle-pwd" data-id="aso002">
+                Show
+              </button>
+            </div>
+          </td>
+          <td>
+            <span class="status-pill active">
+              Active
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button type="button" class="btn-tbl copy" data-action="copy" data-id="aso002">Copy Invite</button>
+              <button type="button" class="btn-tbl" data-action="edit" data-id="aso002">Edit</button>
+              <button type="button" class="btn-tbl" data-action="toggle-status" data-id="aso002">
+                Block
+              </button>
+              <button type="button" class="btn-tbl delete" data-action="delete" data-id="aso002">Delete</button>
+            </div>
+          </td>
+        </tr><tr>
+          <td>
+            <div class="student-name-cell">pritam</div>
+            
+          </td>
+          <td><code>00001</code></td>
+          <td>
+            <div class="pwd-cell">
+              <span>••••••</span>
+              <button type="button" class="pwd-eye-btn" data-action="toggle-pwd" data-id="stu_1796206555410">
+                Show
+              </button>
+            </div>
+          </td>
+          <td>
+            <span class="status-pill active">
+              Active
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button type="button" class="btn-tbl copy" data-action="copy" data-id="stu_1796206555410">Copy Invite</button>
+              <button type="button" class="btn-tbl" data-action="edit" data-id="stu_1796206555410">Edit</button>
+              <button type="button" class="btn-tbl" data-action="toggle-status" data-id="stu_1796206555410">
+                Block
+              </button>
+              <button type="button" class="btn-tbl delete" data-action="delete" data-id="stu_1796206555410">Delete</button>
+            </div>
+          </td>
+        </tr><tr>
+          <td>
+            <div class="student-name-cell">zzzzz</div>
+            
+          </td>
+          <td><code>2222</code></td>
+          <td>
+            <div class="pwd-cell">
+              <span>••••••</span>
+              <button type="button" class="pwd-eye-btn" data-action="toggle-pwd" data-id="stu_1796206564419">
+                Show
+              </button>
+            </div>
+          </td>
+          <td>
+            <span class="status-pill active">
+              Active
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button type="button" class="btn-tbl copy" data-action="copy" data-id="stu_1796206564419">Copy Invite</button>
+              <button type="button" class="btn-tbl" data-action="edit" data-id="stu_1796206564419">Edit</button>
+              <button type="button" class="btn-tbl" data-action="toggle-status" data-id="stu_1796206564419">
+                Block
+              </button>
+              <button type="button" class="btn-tbl delete" data-action="delete" data-id="stu_1796206564419">Delete</button>
+            </div>
+          </td>
+        </tr><tr>
+          <td>
+            <div class="student-name-cell">bfsdfwgf</div>
+            
+          </td>
+          <td><code>3333</code></td>
+          <td>
+            <div class="pwd-cell">
+              <span>••••••</span>
+              <button type="button" class="pwd-eye-btn" data-action="toggle-pwd" data-id="stu_1796206575081">
+                Show
+              </button>
+            </div>
+          </td>
+          <td>
+            <span class="status-pill active">
+              Active
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button type="button" class="btn-tbl copy" data-action="copy" data-id="stu_1796206575081">Copy Invite</button>
+              <button type="button" class="btn-tbl" data-action="edit" data-id="stu_1796206575081">Edit</button>
+              <button type="button" class="btn-tbl" data-action="toggle-status" data-id="stu_1796206575081">
+                Block
+              </button>
+              <button type="button" class="btn-tbl delete" data-action="delete" data-id="stu_1796206575081">Delete</button>
+            </div>
+          </td>
+        </tr><tr>
+          <td>
+            <div class="student-name-cell">preeti</div>
+            
+          </td>
+          <td><code>444</code></td>
+          <td>
+            <div class="pwd-cell">
+              <span>••••••</span>
+              <button type="button" class="pwd-eye-btn" data-action="toggle-pwd" data-id="stu_1796206599658">
+                Show
+              </button>
+            </div>
+          </td>
+          <td>
+            <span class="status-pill active">
+              Active
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button type="button" class="btn-tbl copy" data-action="copy" data-id="stu_1796206599658">Copy Invite</button>
+              <button type="button" class="btn-tbl" data-action="edit" data-id="stu_1796206599658">Edit</button>
+              <button type="button" class="btn-tbl" data-action="toggle-status" data-id="stu_1796206599658">
+                Block
+              </button>
+              <button type="button" class="btn-tbl delete" data-action="delete" data-id="stu_1796206599658">Delete</button>
+            </div>
+          </td>
+        </tr></tbody>
         </table>
       </div>
     </div>
@@ -1620,29 +1960,29 @@
       <form id="studentForm" autocomplete="off">
         <div class="modal-body">
           <div id="studentFormError" class="error-banner hidden" role="alert"></div>
-          <input type="hidden" id="editStudentId" />
+          <input type="hidden" id="editStudentId" value="">
 
           <div class="form-group">
             <label for="fFullName">Full Name *</label>
-            <input type="text" id="fFullName" class="form-input" placeholder="e.g., Rahul Das" required />
+            <input type="text" id="fFullName" class="form-input" placeholder="e.g., Rahul Das" required="">
           </div>
 
           <div class="form-group">
             <label for="fUsername">Username (Unique) *</label>
-            <input type="text" id="fUsername" class="form-input" placeholder="e.g., aso003" required />
+            <input type="text" id="fUsername" class="form-input" placeholder="e.g., aso003" required="">
           </div>
 
           <div class="form-group">
             <label for="fPassword">Password *</label>
             <div class="pwd-gen-row">
-              <input type="text" id="fPassword" class="form-input" placeholder="Enter or generate password" required />
+              <input type="text" id="fPassword" class="form-input" placeholder="Enter or generate password" required="">
               <button type="button" id="genPwdBtn" class="btn-gen-pwd">Generate Strong</button>
             </div>
           </div>
 
           <div class="form-group">
             <label for="fContact">Phone / Email (Optional)</label>
-            <input type="text" id="fContact" class="form-input" placeholder="e.g., 9876543210 or email@example.com" />
+            <input type="text" id="fContact" class="form-input" placeholder="e.g., 9876543210 or email@example.com">
           </div>
 
           <div class="form-group" style="margin-bottom: 0;">
@@ -1731,11 +2071,11 @@
         </div>
 
         <label class="declaration-box" for="agreeCheckbox">
-          <input type="checkbox" id="agreeCheckbox" />
+          <input type="checkbox" id="agreeCheckbox">
           <span>I have read and understood all the instructions and marking scheme (+1.00 / -0.25). I am ready to begin the test.</span>
         </label>
 
-        <button type="button" id="startTestBtn" class="btn-primary" disabled>Start Test Now</button>
+        <button type="button" id="startTestBtn" class="btn-primary" disabled="">Start Test Now</button>
       </div>
     </section>
   </main>
@@ -1869,7 +2209,7 @@
   </main>
 
   <!-- Toast Container -->
-  <div id="toastBanner" class="toast-banner hidden" role="status" aria-live="polite"></div>
+  <div id="toastBanner" class="toast-banner hidden" role="status" aria-live="polite">Copied invite message to clipboard!</div>
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
@@ -1897,9 +2237,55 @@
 
     /* DEFAULT_STUDENTS_START */
     const DEFAULT_STUDENTS = [
-      { id: "aso001", name: "Rahul Das", username: "aso001", password: "pass123", contact: "", status: "Active" },
-      { id: "aso002", name: "Priya Mohanty", username: "aso002", password: "pass456", contact: "", status: "Active" }
-    ];
+  {
+    "id": "aso001",
+    "name": "Rahul Das",
+    "username": "aso001",
+    "password": "pass123",
+    "contact": "",
+    "status": "Active"
+  },
+  {
+    "id": "aso002",
+    "name": "Priya Mohanty",
+    "username": "aso002",
+    "password": "pass456",
+    "contact": "",
+    "status": "Active"
+  },
+  {
+    "id": "stu_1796206555410",
+    "name": "pritam",
+    "username": "00001",
+    "password": "00001",
+    "contact": "",
+    "status": "Active"
+  },
+  {
+    "id": "stu_1796206564419",
+    "name": "zzzzz",
+    "username": "2222",
+    "password": "2222",
+    "contact": "",
+    "status": "Active"
+  },
+  {
+    "id": "stu_1796206575081",
+    "name": "bfsdfwgf",
+    "username": "3333",
+    "password": "3333",
+    "contact": "",
+    "status": "Active"
+  },
+  {
+    "id": "stu_1796206599658",
+    "name": "preeti",
+    "username": "444",
+    "password": "444",
+    "contact": "",
+    "status": "Active"
+  }
+];
     /* DEFAULT_STUDENTS_END */
 
     /* =========================================================================
@@ -2014,13 +2400,10 @@
     const toastBanner = document.getElementById("toastBanner");
 
     // Login DOM
-    const loginCardTitle = document.getElementById("loginCardTitle");
-    const loginCardSubtitle = document.getElementById("loginCardSubtitle");
+    const tabStudentBtn = document.getElementById("tabStudentBtn");
+    const tabAdminBtn = document.getElementById("tabAdminBtn");
     const panelStudentLogin = document.getElementById("panelStudentLogin");
     const panelAdminLogin = document.getElementById("panelAdminLogin");
-    const studentFooter = document.getElementById("studentFooter");
-    const discreetAdminLink = document.getElementById("discreetAdminLink");
-    const backToStudentBtn = document.getElementById("backToStudentBtn");
     const studentLoginForm = document.getElementById("studentLoginForm");
     const studentUsernameInput = document.getElementById("studentUsernameInput");
     const studentPasswordInput = document.getElementById("studentPasswordInput");
@@ -2126,7 +2509,6 @@
       screenInstructions.classList.add("hidden");
       screenExam.classList.add("hidden");
       screenResult.classList.add("hidden");
-      studentFooter.classList.add("hidden");
 
       if (name === "exam" || name === "admin") {
         portalHeader.classList.add("hidden");
@@ -2134,10 +2516,7 @@
         portalHeader.classList.remove("hidden");
       }
 
-      if (name === "login") {
-        screenLogin.classList.remove("hidden");
-        studentFooter.classList.remove("hidden");
-      }
+      if (name === "login") screenLogin.classList.remove("hidden");
       if (name === "admin") {
         screenAdmin.classList.remove("hidden");
         renderAdminDashboard();
@@ -2149,44 +2528,30 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function setLoginMode(mode) {
-      studentLoginError.classList.add("hidden");
-      adminLoginError.classList.add("hidden");
-      if (mode === "admin") {
-        loginCardTitle.textContent = "Admin Login";
-        loginCardSubtitle.textContent = "Sign in to manage paid students and assign credentials.";
-        panelStudentLogin.classList.add("hidden");
-        panelAdminLogin.classList.remove("hidden");
-      } else {
-        loginCardTitle.textContent = "Student Login";
-        loginCardSubtitle.textContent = "Enter your assigned Candidate ID and Password to begin.";
-        panelAdminLogin.classList.add("hidden");
-        panelStudentLogin.classList.remove("hidden");
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function copyTextFallback(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Copied invite message to clipboard!");
+      } catch (err) {
+        showToast("Could not copy automatically. Please copy manually.");
       }
-    }
-
-    function getCleanStudentUrl() {
-      if (window.location.origin && window.location.origin !== "null") {
-        return window.location.origin + window.location.pathname;
-      }
-      return window.location.href.split("?")[0].split("#")[0];
-    }
-
-    function checkInitialRoute() {
-      const params = new URLSearchParams(window.location.search);
-      const isAdminRoute = params.get("admin") === "true" || window.location.hash.toLowerCase() === "#admin";
-      setLoginMode(isAdminRoute ? "admin" : "student");
-      showScreen("login");
-    }
-
-    function formatTime(totalSeconds) {
-      const mins = Math.floor(totalSeconds / 60);
-      const secs = totalSeconds % 60;
-      return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+      document.body.removeChild(ta);
     }
 
     function generateStrongPassword() {
-      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789@#";
+      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789@#";
       let pwd = "";
       for (let i = 0; i < 8; i++) {
         pwd += chars.charAt(Math.floor(Math.random() * chars.length));
@@ -2194,70 +2559,14 @@
       return pwd;
     }
 
-    function copyTextFallback(text) {
-      try {
-        const textarea = document.createElement("textarea");
-        textarea.value = text;
-        textarea.style.position = "fixed";
-        textarea.style.opacity = "0";
-        document.body.appendChild(textarea);
-        textarea.focus();
-        textarea.select();
-        const ok = document.execCommand("copy");
-        document.body.removeChild(textarea);
-        showToast(ok ? "Invite copied to clipboard!" : "Could not copy automatically.");
-      } catch (err) {
-        showToast("Could not copy automatically.");
-      }
-    }
-
     /* =========================================================================
-       STORAGE INITIALIZATION & CRUD (FIRESTORE CLOUD + LOCAL STORAGE FALLBACK)
+       FIREBASE CLOUD SYNC INITIALIZATION (STRICT RULES 1, 2, 3)
        ========================================================================= */
-    const LOCAL_STORAGE_KEY = "aso_cbt_students_v1";
-
-    function loadFromLocal() {
-      try {
-        const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (Array.isArray(parsed) && parsed.length > 0) {
-            students = parsed;
-            return;
-          }
-        }
-        students = JSON.parse(JSON.stringify(DEFAULT_STUDENTS));
-        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(students));
-      } catch (err) {
-        students = JSON.parse(JSON.stringify(DEFAULT_STUDENTS));
-      }
-    }
-
-    function saveToLocal() {
-      try {
-        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(students));
-      } catch (err) {
-        // Ignore storage quota errors
-      }
-    }
-
-    function updateStorageBadge(cloud) {
-      isCloudSync = cloud;
-      storageBadge.classList.remove("cloud", "local");
-      if (cloud) {
-        storageBadge.classList.add("cloud");
-        storageBadgeText.textContent = "Cloud Synced";
-      } else {
-        storageBadge.classList.add("local");
-        storageBadgeText.textContent = "Local Mode";
-      }
-    }
-
     async function initStorage() {
       let activeConfig = null;
       if (typeof __firebase_config !== "undefined" && __firebase_config) {
         try {
-          activeConfig = typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config;
+          activeConfig = JSON.parse(__firebase_config);
         } catch (e) {
           activeConfig = null;
         }
@@ -2265,9 +2574,9 @@
         activeConfig = FIREBASE_CONFIG;
       }
 
-      if (!activeConfig || !activeConfig.apiKey) {
-        loadFromLocal();
+      if (!activeConfig) {
         updateStorageBadge(false);
+        renderAdminDashboard();
         return;
       }
 
@@ -2276,6 +2585,7 @@
         const auth = getAuth(app);
         db = getFirestore(app);
 
+        // RULE 3: Authenticate FIRST before any Firestore query
         if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
           const cred = await signInWithCustomToken(auth, __initial_auth_token);
           authUser = cred.user;
@@ -2284,69 +2594,149 @@
           authUser = cred.user;
         }
 
+        if (!authUser) {
+          updateStorageBadge(false);
+          return;
+        }
+
+        // RULE 1 & RULE 2: Strict public path, simple collection query
         const studentsCol = collection(db, "artifacts", appId, "public", "data", "students");
         onSnapshot(
           studentsCol,
           async (snapshot) => {
+            isCloudSync = true;
+            updateStorageBadge(true);
+
             if (snapshot.empty) {
+              // Seed default starter students on first run
               for (const st of DEFAULT_STUDENTS) {
-                await setDoc(doc(studentsCol, st.id), st);
+                await setDoc(doc(db, "artifacts", appId, "public", "data", "students", st.id), st);
               }
               return;
             }
-            const loaded = [];
-            snapshot.forEach((docSnap) => {
-              loaded.push(docSnap.data());
-            });
-            loaded.sort((a, b) => (a.username || "").localeCompare(b.username || ""));
-            students = loaded;
-            updateStorageBadge(true);
-            if (!screenAdmin.classList.contains("hidden")) {
-              renderAdminDashboard();
-            }
+
+            const fetched = [];
+            snapshot.forEach((d) => fetched.push({ id: d.id, ...d.data() }));
+            fetched.sort((a, b) => (a.username || "").localeCompare(b.username || ""));
+            students = fetched;
+            renderAdminDashboard();
           },
-          () => {
-            loadFromLocal();
+          (error) => {
+            console.error("Firestore sync error:", error);
+            isCloudSync = false;
             updateStorageBadge(false);
           }
         );
       } catch (err) {
-        loadFromLocal();
+        console.error("Firebase init failed, using Local Mode:", err);
+        isCloudSync = false;
         updateStorageBadge(false);
       }
     }
 
-    async function saveStudentRecord(record) {
-      if (isCloudSync && db) {
-        try {
-          const studentsCol = collection(db, "artifacts", appId, "public", "data", "students");
-          await setDoc(doc(studentsCol, record.id), record);
-          return;
-        } catch (err) {
-          // Fallback to local if cloud write fails
-        }
+    function updateStorageBadge(cloud) {
+      if (cloud) {
+        storageBadge.className = "sync-badge cloud";
+        storageBadgeText.textContent = "Cloud Sync Active";
+      } else {
+        storageBadge.className = "sync-badge local";
+        storageBadgeText.textContent = "Local Mode";
       }
-      const idx = students.findIndex((s) => s.id === record.id);
-      if (idx >= 0) students[idx] = record;
-      else students.push(record);
-      saveToLocal();
-      renderAdminDashboard();
+    }
+
+    async function saveStudentRecord(record) {
+      if (isCloudSync && db && authUser) {
+        await setDoc(doc(db, "artifacts", appId, "public", "data", "students", record.id), record);
+      } else {
+        const idx = students.findIndex((s) => s.id === record.id);
+        if (idx >= 0) students[idx] = record;
+        else students.push(record);
+        renderAdminDashboard();
+      }
     }
 
     async function deleteStudentRecord(id) {
-      if (isCloudSync && db) {
-        try {
-          const studentsCol = collection(db, "artifacts", appId, "public", "data", "students");
-          await deleteDoc(doc(studentsCol, id));
-          return;
-        } catch (err) {
-          // Fallback to local if cloud delete fails
-        }
+      if (isCloudSync && db && authUser) {
+        await deleteDoc(doc(db, "artifacts", appId, "public", "data", "students", id));
+      } else {
+        students = students.filter((s) => s.id !== id);
+        renderAdminDashboard();
       }
-      students = students.filter((s) => s.id !== id);
-      saveToLocal();
-      renderAdminDashboard();
     }
+
+    /* =========================================================================
+       LOGIN TABS & AUTHENTICATION
+       ========================================================================= */
+    tabStudentBtn.addEventListener("click", () => {
+      tabStudentBtn.classList.add("active");
+      tabAdminBtn.classList.remove("active");
+      panelStudentLogin.classList.remove("hidden");
+      panelAdminLogin.classList.add("hidden");
+      studentLoginError.classList.add("hidden");
+    });
+
+    tabAdminBtn.addEventListener("click", () => {
+      tabAdminBtn.classList.add("active");
+      tabStudentBtn.classList.remove("active");
+      panelAdminLogin.classList.remove("hidden");
+      panelStudentLogin.classList.add("hidden");
+      adminLoginError.classList.add("hidden");
+    });
+
+    document.querySelectorAll(".eye-toggle-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const input = document.getElementById(btn.dataset.target);
+        if (input.type === "password") {
+          input.type = "text";
+          btn.textContent = "Hide";
+        } else {
+          input.type = "password";
+          btn.textContent = "Show";
+        }
+      });
+    });
+
+    studentLoginForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const uname = studentUsernameInput.value.trim();
+      const pwd = studentPasswordInput.value;
+
+      const found = students.find((s) => s.username.toLowerCase() === uname.toLowerCase() && s.password === pwd);
+      if (!found) {
+        studentLoginError.textContent = "Invalid Username or Password. Please check your credentials or contact support.";
+        studentLoginError.classList.remove("hidden");
+        return;
+      }
+
+      if (found.status !== "Active") {
+        studentLoginError.textContent = "Your account is currently Inactive / Suspended. Please contact the administrator.";
+        studentLoginError.classList.remove("hidden");
+        return;
+      }
+
+      studentLoginError.classList.add("hidden");
+      currentStudent = found;
+      instStudentName.textContent = found.name;
+      instStudentId.textContent = found.username;
+      agreeCheckbox.checked = false;
+      startTestBtn.disabled = true;
+      showScreen("instructions");
+    });
+
+    adminLoginForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const uname = adminUsernameInput.value.trim();
+      const pwd = adminPasswordInput.value;
+
+      if (uname !== ADMIN_CREDENTIALS.username || pwd !== ADMIN_CREDENTIALS.password) {
+        adminLoginError.textContent = "Invalid Admin Username or Password.";
+        adminLoginError.classList.remove("hidden");
+        return;
+      }
+
+      adminLoginError.classList.add("hidden");
+      showScreen("admin");
+    });
 
     function handleLogout() {
       clearInterval(timerInterval);
@@ -2358,7 +2748,6 @@
       adminPasswordInput.value = "";
       studentLoginError.classList.add("hidden");
       adminLoginError.classList.add("hidden");
-      setLoginMode("student");
       showScreen("login");
     }
 
@@ -2367,76 +2756,10 @@
     resultLogoutBtn.addEventListener("click", handleLogout);
 
     /* =========================================================================
-       LOGIN MODE SWITCHING & AUTHENTICATION
-       ========================================================================= */
-    discreetAdminLink.addEventListener("click", (e) => {
-      e.preventDefault();
-      setLoginMode("admin");
-    });
-
-    backToStudentBtn.addEventListener("click", (e) => {
-      e.preventDefault();
-      setLoginMode("student");
-    });
-
-    document.querySelectorAll(".eye-toggle-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const target = document.getElementById(btn.dataset.target);
-        if (!target) return;
-        const isPassword = target.type === "password";
-        target.type = isPassword ? "text" : "password";
-        btn.textContent = isPassword ? "Hide" : "Show";
-      });
-    });
-
-    studentLoginForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const uname = studentUsernameInput.value.trim();
-      const pwd = studentPasswordInput.value;
-
-      const match = students.find(
-        (s) => s.username.toLowerCase() === uname.toLowerCase() && s.password === pwd
-      );
-
-      if (!match) {
-        studentLoginError.textContent = "Invalid Candidate ID or Password. Please check your credentials.";
-        studentLoginError.classList.remove("hidden");
-        return;
-      }
-
-      if (match.status !== "Active") {
-        studentLoginError.textContent = "Your account is currently inactive or blocked. Please contact the administrator.";
-        studentLoginError.classList.remove("hidden");
-        return;
-      }
-
-      studentLoginError.classList.add("hidden");
-      currentStudent = match;
-      instStudentName.textContent = match.name;
-      instStudentId.textContent = match.username;
-      agreeCheckbox.checked = false;
-      startTestBtn.disabled = true;
-      showScreen("instructions");
-    });
-
-    adminLoginForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const uname = adminUsernameInput.value.trim();
-      const pwd = adminPasswordInput.value;
-
-      if (uname === ADMIN_CREDENTIALS.username && pwd === ADMIN_CREDENTIALS.password) {
-        adminLoginError.classList.add("hidden");
-        showScreen("admin");
-      } else {
-        adminLoginError.textContent = "Invalid Admin Username or Password.";
-        adminLoginError.classList.remove("hidden");
-      }
-    });
-
-    /* =========================================================================
-       ADMIN DASHBOARD RENDERING & ACTIONS
+       ADMIN DASHBOARD LOGIC
        ========================================================================= */
     function renderAdminDashboard() {
+      const query = (studentSearchInput.value || "").trim().toLowerCase();
       const total = students.length;
       const active = students.filter((s) => s.status === "Active").length;
       const inactive = total - active;
@@ -2445,7 +2768,6 @@
       statActiveStudents.textContent = active;
       statInactiveStudents.textContent = inactive;
 
-      const query = (studentSearchInput.value || "").trim().toLowerCase();
       const filtered = students.filter(
         (s) =>
           s.name.toLowerCase().includes(query) ||
@@ -2458,10 +2780,9 @@
         studentsTableBody.innerHTML = `
           <tr>
             <td colspan="5" style="text-align: center; padding: 28px; color: var(--slate-500);">
-              No matching students found. Click <strong>+ Add New Student</strong> to create one.
+              No students found. Click <strong>"+ Add New Student"</strong> to create one.
             </td>
-          </tr>
-        `;
+          </tr>`;
         return;
       }
 
@@ -2526,7 +2847,7 @@
         else revealedPasswords.add(id);
         renderAdminDashboard();
       } else if (action === "copy") {
-        const url = getCleanStudentUrl();
+        const url = window.location.href.split("#")[0];
         const msg = `Hello ${st.name},\nYour ASO CBT Practice Test (Odisha Geography) login is ready!\n\nTest Link: ${url}\nUsername: ${st.username}\nPassword: ${st.password}\n\nAll the best!`;
         copyTextFallback(msg);
       } else if (action === "edit") {
@@ -2534,87 +2855,12 @@
       } else if (action === "toggle-status") {
         const updated = { ...st, status: st.status === "Active" ? "Inactive" : "Active" };
         await saveStudentRecord(updated);
-        showToast(`Student ${updated.status === "Active" ? "activated" : "blocked"}.`);
+        showToast(`${st.name} is now ${updated.status}.`);
       } else if (action === "delete") {
         deleteTargetId = st.id;
         deleteTargetName.textContent = `${st.name} (${st.username})`;
         deleteStudentModal.classList.remove("hidden");
       }
-    });
-
-    // Export / Publish for GitHub Pages (Always resets DOM to clean Student Login state)
-    exportGithubBtn.addEventListener("click", () => {
-      const clone = document.documentElement.cloneNode(true);
-
-      // Reset screens so exported file ALWAYS opens on the clean Student Login page
-      const showIds = ["portalHeader", "screenLogin", "panelStudentLogin", "studentFooter"];
-      const hideIds = [
-        "panelAdminLogin",
-        "screenAdmin",
-        "screenInstructions",
-        "screenExam",
-        "screenResult",
-        "submitModal",
-        "studentFormModal",
-        "deleteStudentModal",
-        "toastBanner",
-        "studentLoginError",
-        "adminLoginError",
-        "studentFormError"
-      ];
-
-      showIds.forEach((id) => {
-        const el = clone.querySelector(`#${id}`);
-        if (el) el.classList.remove("hidden");
-      });
-
-      hideIds.forEach((id) => {
-        const el = clone.querySelector(`#${id}`);
-        if (el) el.classList.add("hidden");
-      });
-
-      const titleEl = clone.querySelector("#loginCardTitle");
-      if (titleEl) titleEl.textContent = "Student Login";
-      const subEl = clone.querySelector("#loginCardSubtitle");
-      if (subEl) subEl.textContent = "Enter your assigned Candidate ID and Password to begin.";
-
-      // Clear all input fields, checkboxes, and dynamic DOM content
-      clone.querySelectorAll("input").forEach((inp) => {
-        if (inp.type === "checkbox" || inp.type === "radio") {
-          inp.checked = false;
-          inp.removeAttribute("checked");
-        } else {
-          inp.value = "";
-          inp.removeAttribute("value");
-        }
-      });
-
-      ["studentsTableBody", "paletteGrid", "optionsContainer", "reviewList", "toastBanner"].forEach((id) => {
-        const el = clone.querySelector(`#${id}`);
-        if (el) el.innerHTML = "";
-      });
-
-      const currentHtml = "<!DOCTYPE html>\n" + clone.outerHTML;
-      const serialized = JSON.stringify(students, null, 2);
-      const markerRegex = /\/\* DEFAULT_STUDENTS_START \*\/[\s\S]*?\/\* DEFAULT_STUDENTS_END \*\//;
-      const replacement = `/* DEFAULT_STUDENTS_START */\n    const DEFAULT_STUDENTS = ${serialized};\n    /* DEFAULT_STUDENTS_END */`;
-
-      if (!markerRegex.test(currentHtml)) {
-        showToast("Export marker not found.");
-        return;
-      }
-
-      const updatedHtml = currentHtml.replace(markerRegex, replacement);
-      const blob = new Blob([updatedHtml], { type: "text/html;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "index.html";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      showToast("Downloaded clean index.html for GitHub Pages!");
     });
 
     // Add / Edit Student Modal
@@ -2698,6 +2944,31 @@
       }
       deleteTargetId = null;
       deleteStudentModal.classList.add("hidden");
+    });
+
+    // Export / Publish for GitHub Pages
+    exportGithubBtn.addEventListener("click", () => {
+      const currentHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const serialized = JSON.stringify(students, null, 2);
+      const markerRegex = /\/\* DEFAULT_STUDENTS_START \*\/[\s\S]*?\/\* DEFAULT_STUDENTS_END \*\//;
+      const replacement = `/* DEFAULT_STUDENTS_START */\n    const DEFAULT_STUDENTS = ${serialized};\n    /* DEFAULT_STUDENTS_END */`;
+
+      if (!markerRegex.test(currentHtml)) {
+        showToast("Export marker not found.");
+        return;
+      }
+
+      const updatedHtml = currentHtml.replace(markerRegex, replacement);
+      const blob = new Blob([updatedHtml], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Downloaded updated index.html for GitHub Pages!");
     });
 
     /* =========================================================================
@@ -2927,11 +3198,8 @@
 
     printScoreBtn.addEventListener("click", () => window.print());
 
-    // Set initial route (Student Login by default; Admin Login only if ?admin=true or #admin)
-    checkInitialRoute();
-
     // Start storage initialization on load
     initStorage();
   </script>
-</body>
-</html>
+
+<div id="fs_div_all" style="all:initial;"></div></body></html>
